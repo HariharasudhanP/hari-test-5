@@ -1,0 +1,87 @@
+.wrap {
+  scroll-margin-top: 84px;
+}
+
+.card {
+  padding: var(--space-8);
+}
+
+.header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-8);
+  border-bottom: 1px solid color-mix(in oklab, var(--color-border) 70%, transparent 30%);
+  padding-bottom: var(--space-6);
+}
+
+.eyebrow {
+  font: var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.title {
+  font: var(--font-display);
+  letter-spacing: -0.02em;
+  max-width: 22ch;
+  margin-top: var(--space-3);
+}
+
+.signature {
+  display: grid;
+  justify-items: end;
+  gap: 10px;
+  min-width: 200px;
+}
+
+.sigLine {
+  width: 180px;
+  height: 2px;
+  background: color-mix(in oklab, var(--color-accent) 80%, black 20%);
+  border-radius: 999px;
+  box-shadow: 0 10px 30px rgba(11, 43, 214, 0.18);
+}
+
+.sigText {
+  font: var(--font-mono);
+  color: var(--color-muted);
+}
+
+.body {
+  padding-top: var(--space-6);
+  display: grid;
+  gap: var(--space-6);
+}
+
+.lede {
+  max-width: 72ch;
+  color: color-mix(in oklab, var(--color-fg) 88%, var(--color-muted) 12%);
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.actionLink {
+  text-decoration: none;
+}
+
+@media (max-width: 720px) {
+  .card {
+    padding: var(--space-6);
+  }
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .signature {
+    justify-items: start;
+  }
+  .title {
+    max-width: 26ch;
+  }
+}

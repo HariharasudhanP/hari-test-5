@@ -1,0 +1,116 @@
+.page {
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-fg);
+}
+
+.skipLink {
+  position: absolute;
+  inset-inline-start: var(--space-4);
+  inset-block-start: var(--space-4);
+  padding: 8px 10px;
+  border-radius: var(--radius-2);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-fg);
+  font: var(--font-ui);
+  z-index: 10;
+  transform: translateY(-150%);
+  transition: transform 180ms ease;
+}
+.skipLink:focus {
+  transform: translateY(0);
+  outline: none;
+  box-shadow: var(--shadow-focus);
+}
+
+.chrome {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: color-mix(in oklab, var(--color-bg) 75%, white 25%);
+  border-bottom: 1px solid var(--color-border);
+  backdrop-filter: saturate(1.1) blur(10px);
+}
+
+.nav {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-6);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--color-fg);
+}
+.brand:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus);
+  border-radius: var(--radius-2);
+}
+
+.brandMark {
+  font: var(--font-display);
+  letter-spacing: -0.01em;
+  color: var(--color-accent);
+}
+.brandText {
+  font: var(--font-ui-strong);
+}
+
+.navLinks {
+  display: flex;
+  gap: var(--space-5);
+  align-items: center;
+}
+
+.navLink {
+  font: var(--font-ui);
+  text-decoration: none;
+  color: var(--color-muted);
+  padding: 6px 8px;
+  border-radius: var(--radius-2);
+  transition: color 140ms ease, background 140ms ease;
+}
+.navLink:hover {
+  color: var(--color-fg);
+  background: var(--color-surface);
+}
+.navLink:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus);
+  background: var(--color-surface);
+  color: var(--color-fg);
+}
+
+.main {
+  padding: var(--space-10) 0 var(--space-12);
+}
+
+.container {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+}
+
+.sections {
+  margin-top: var(--space-10);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-10);
+}
+
+@media (min-width: 900px) {
+  .sections {
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: var(--space-10);
+    align-items: start;
+  }
+}

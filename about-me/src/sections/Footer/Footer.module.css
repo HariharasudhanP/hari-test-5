@@ -1,0 +1,66 @@
+.wrap {
+  padding: 0 0 var(--space-10);
+}
+
+.container {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+}
+
+.card {
+  padding: var(--space-7);
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-8);
+  align-items: flex-start;
+}
+
+.title {
+  font: var(--font-ui-strong);
+}
+.body {
+  margin-top: var(--space-2);
+  color: var(--color-muted);
+  max-width: 54ch;
+}
+
+.right {
+  display: grid;
+  gap: var(--space-2);
+  justify-items: end;
+}
+.link {
+  font: var(--font-ui-strong);
+  color: var(--color-accent);
+  text-decoration: none;
+  padding: 6px 8px;
+  border-radius: var(--radius-2);
+}
+.link:hover {
+  background: color-mix(in oklab, var(--color-accent) 8%, white 92%);
+}
+.link:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus);
+}
+
+.meta {
+  font: var(--font-mono);
+  color: var(--color-muted);
+}
+
+.legal {
+  margin-top: var(--space-4);
+  font: var(--font-mono);
+  color: color-mix(in oklab, var(--color-muted) 88%, var(--color-fg) 12%);
+}
+
+@media (max-width: 720px) {
+  .card {
+    flex-direction: column;
+  }
+  .right {
+    justify-items: start;
+  }
+}

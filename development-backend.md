@@ -1,0 +1,3 @@
+No backend work is in scope for this project (`hasBackend: false`). I’m not producing any backend source/tests because there are no API contracts, server, or data layer to implement for a static React “About Me” page.
+
+If you later decide to add a backend slice (e.g., `/api/profile` to serve bio/skills/projects), share the API contract and stack choice and I’ll implement handlers → services → repositories plus unit tests.

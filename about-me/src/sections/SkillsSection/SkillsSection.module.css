@@ -1,0 +1,37 @@
+.wrap {
+  scroll-margin-top: 84px;
+}
+
+.card {
+  padding: var(--space-7);
+}
+
+.header {
+  display: grid;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+}
+
+.title {
+  font: var(--font-h2);
+  letter-spacing: 0.01em;
+}
+
+.subtitle {
+  color: var(--color-muted);
+  max-width: 52ch;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: color-mix(in oklab, var(--color-accent) 70%, white 30%);
+  box-shadow: 0 0 0 2px color-mix(in oklab, var(--color-accent-2) 35%, white 65%);
+}
